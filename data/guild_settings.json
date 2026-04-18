@@ -1,0 +1,18 @@
+{
+  "1032622815255470100": {
+    "mode": "speed",
+    "rounds": 30,
+    "answer_mode": "multi",
+    "answer_time_limit": 40,
+    "questionid": "",
+    "silence_test_enabled": true
+  },
+  "943781435452571658": {
+    "mode": "solo",
+    "rounds": 5,
+    "answer_mode": "multi",
+    "answer_time_limit": 25,
+    "questionid": "",
+    "silence_test_enabled": true
+  }
+}

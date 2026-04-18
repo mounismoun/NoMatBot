@@ -1,0 +1,375 @@
+{
+  "questionid": "vocaloid",
+  "questions": [
+    {
+      "id": "jpop-001",
+      "composer": "WhiteFlame",
+      "title": "천본앵(千本桜)",
+      "aliases": [
+        "천본앵"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=nHGW_wUfqkQ",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-001.webm"
+    },
+    {
+      "id": "jpop-002",
+      "composer": "HACHI",
+      "title": "Matoryoshka (ORIGINAL)",
+      "aliases": [
+        "마트료시카"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=13OUbaozM9o",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-002.webm"
+    },
+    {
+      "id": "jpop-003",
+      "composer": "wowaka",
+      "title": "Unknown Mother-Goose (Official Video) ft. Hatsune Miku",
+      "aliases": [
+        "언노운마더구스"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=P_CSdxSGfaA",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-003.webm"
+    },
+    {
+      "id": "jpop-004",
+      "composer": "Orangestar",
+      "title": "アスノヨゾラ哨戒班 (feat. IA) Official Video",
+      "aliases": [
+        "내일의밤하늘초계반"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=XogSflwXgpw",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-004.webm"
+    },
+    {
+      "id": "jpop-005",
+      "composer": "DECO*27",
+      "title": "ゴーストルール",
+      "aliases": [
+        "고스트룰",
+        "고스트루루",
+        "고스토루루"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=WJDDhH9o7e4",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-005.webm"
+    },
+    {
+      "id": "jpop-006",
+      "composer": "HACHI",
+      "title": "DUNE feat.Hatsune Miku",
+      "aliases": [
+        "모래의행성"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=HBuKgYt4aeM",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-006.webm"
+    },
+    {
+      "id": "jpop-007",
+      "composer": "ke-san B",
+      "title": "六兆年と一夜物語 【IAオリジナル曲・PV付】- KEMU VOXX",
+      "aliases": [
+        "육조년과하룻밤이야기"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=Om3MTou2kPg",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-007.webm"
+    },
+    {
+      "id": "jpop-008",
+      "composer": "HACHI,Kenshi Yonezu",
+      "title": "DONUT HOLE",
+      "aliases": [
+        "도넛홀"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=nJfaXyDLwy4",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-008.webm"
+    },
+    {
+      "id": "jpop-009",
+      "composer": "DECO*27",
+      "title": "ヒバナ feat. 初音ミク",
+      "aliases": [
+        "히바나"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=hxSg2Ioz3LM",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-009.webm"
+    },
+    {
+      "id": "jpop-010",
+      "composer": "れるりりfeat.初音ミク&GUMI",
+      "title": "脳漿炸裂ガール/Brain Fluid Explosion Girl - rerulili feat.miku&gumi",
+      "aliases": [
+        "뇌장작렬걸"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=Ey_NHZNYTeE",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-010.webm"
+    },
+    {
+      "id": "jpop-011",
+      "composer": "Iyowa",
+      "title": "きゅうくらりん",
+      "aliases": [
+        "큐쿠라링",
+        "큐쿠라린",
+        "두근어질"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=75hkKzWnOTc",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-011.webm"
+    },
+    {
+      "id": "jpop-012",
+      "composer": "Tsumiki feat.KAFU",
+      "title": "フォニイ",
+      "aliases": [
+        "포니"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=Cn9NpA227B8",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-012.webm"
+    },
+    {
+      "id": "jpop-013",
+      "composer": "사츠키",
+      "title": "メズマライザー (feat. 初音ミク & 重音テト)",
+      "aliases": [
+        "메스머라이저",
+        "mesmerizer"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=ibjWftkJrd4",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-013.webm"
+    },
+    {
+      "id": "jpop-014",
+      "composer": "Jin",
+      "title": "Kagerou Days",
+      "aliases": [
+        "카게로우데이즈",
+        "아지랑이데이즈"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=Eiq0tYTfRJc",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-014.webm"
+    },
+    {
+      "id": "jpop-015",
+      "composer": "나유탄성인",
+      "title": "ダンスロボットダンス",
+      "aliases": [
+        "댄스로봇댄스",
+        "dancerobotdance"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=J6T-SlyAKuE",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-015.webm"
+    },
+    {
+      "id": "jpop-016",
+      "composer": "balloon",
+      "title": "シャルル",
+      "aliases": [
+        "샤를",
+        "샤루루"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=Ut64ptd0bYk",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-016.webm"
+    },
+    {
+      "id": "jpop-017",
+      "composer": "Crusher-P",
+      "title": "Echo",
+      "aliases": [
+        "에코",
+        "echo",
+        "Echo"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=mQFokUq9LYs",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-017.webm"
+    },
+    {
+      "id": "jpop-018",
+      "composer": "Kanaria",
+      "title": "KING",
+      "aliases": [
+        "킹",
+        "king",
+        "King"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=JWT8vQ0PUIE",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-018.webm"
+    },
+    {
+      "id": "jpop-019",
+      "composer": "Omoi",
+      "title": "テオ feat. 初音ミク",
+      "aliases": [
+        "테오",
+        "teo",
+        "TEO"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=bmkY2yc1K7Q",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-019.webm"
+    },
+    {
+      "id": "jpop-020",
+      "composer": "누유리",
+      "title": "ロウワー",
+      "aliases": [
+        "로워",
+        "lower"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=dWBYKVvgZ5s",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-020.webm"
+    },
+    {
+      "id": "jpop-021",
+      "composer": "Hiiragi Magnetite",
+      "title": "マーシャル・マキシマイザー",
+      "aliases": [
+        "마셜맥시마이저",
+        "맥시마이저"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=_iNTHDSRQvM",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-021.webm"
+    },
+    {
+      "id": "jpop-022",
+      "composer": "미키토P",
+      "title": "いーあるふぁんくらぶ feat.GUMI、鏡音リン",
+      "aliases": [
+        "이아루판크라부",
+        "하나둘팬클럽"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=at91UAVFMUE",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-022.webm"
+    },
+    {
+      "id": "jpop-023",
+      "composer": "이나바쿠모리",
+      "title": "ラグトレイン",
+      "aliases": [
+        "라그트레인",
+        "래그트레인",
+        "레그트레인",
+        "lagtrain"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=rIfNbSk7kbE",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-023.webm"
+    },
+    {
+      "id": "jpop-024",
+      "composer": "DECO*27",
+      "title": "妄想感傷代償連盟",
+      "aliases": [
+        "망상감상대상연맹"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=9B8ZG8FvNWU",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-024.webm"
+    },
+    {
+      "id": "jpop-025",
+      "composer": "Orangestar",
+      "title": "DAYBREAK FRONTLINE",
+      "aliases": [
+        "데이브레이크프론트라인",
+        "daybreakfrontline"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=6Io5B6_j7K4",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-025.webm"
+    },
+    {
+      "id": "jpop-026",
+      "composer": "Kairiki bear",
+      "title": "ダーリンダンス",
+      "aliases": [
+        "달링댄스",
+        "다린단스"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=b1zJC-bgBaQ",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-026.webm"
+    },
+    {
+      "id": "jpop-027",
+      "composer": "Giga",
+      "title": "劣等上等 feat. 鏡音リン・レン",
+      "aliases": [
+        "열등상등"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=IdekFd3D6q8",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-027.webm"
+    },
+    {
+      "id": "jpop-028",
+      "composer": "Yoshida Yasei",
+      "title": "オーバーライド",
+      "aliases": [
+        "오바라이도",
+        "오버라이드",
+        "override"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=5ic1N2bBRkM",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-028.webm"
+    },
+    {
+      "id": "jpop-029",
+      "composer": "Sasuke Haraguchi",
+      "title": "人マニア",
+      "aliases": [
+        "사람매니아",
+        "사람마니아",
+        "히토마니아"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=L_5XcE4LrYs",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-029.webm"
+    },
+    {
+      "id": "jpop-030",
+      "composer": "Reol",
+      "title": "【初音ミク】 ヒビカセ 【オリジナル】",
+      "aliases": [
+        "히비카세",
+        "hibikase",
+        "Hibikase"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=TkroHwQYpFE",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-030.webm"
+    },
+    {
+      "id": "jpop-031",
+      "composer": "Chinozo",
+      "title": "グッバイ宣言",
+      "aliases": [
+        "굿바이선언"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=vfLfonEeoyM",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-031.webm"
+    },
+    {
+      "id": "jpop-032",
+      "composer": "DECO*27",
+      "title": "ラビットホール",
+      "aliases": [
+        "래빗홀"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=MTXs3LIAE24",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-032.webm"
+    },
+    {
+      "id": "jpop-033",
+      "composer": "쓰리이",
+      "title": "エゴロック (long ver.)",
+      "aliases": [
+        "에고록",
+        "에고로쿠"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=ids_KdyW24k",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-033.webm"
+    },
+    {
+      "id": "jpop-034",
+      "composer": "Iyowa",
+      "title": "1000年生きてる",
+      "aliases": [
+        "천년을살고있어",
+        "1000년을살고있어"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=oaM4Bc9eKMA",
+      "cached_file_path": "D:\\workspace\\NoMatBot\\assets\\vocaloid\\downloads\\jpop-034.webm"
+    }
+  ]
+}

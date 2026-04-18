@@ -1,0 +1,1 @@
+"""NoMatBot package."""

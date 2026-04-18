@@ -1,0 +1,36 @@
+{
+  "1032622815255470100": {
+    "417408916419379220": {
+      "games_played": 42,
+      "last_played_at": "2026-04-17T14:36:42.735773+00:00",
+      "total_correct_answers": 65,
+      "wins": 17
+    },
+    "425649423603990529": {
+      "games_played": 8,
+      "last_played_at": "2026-04-17T04:38:03.511275+00:00",
+      "total_correct_answers": 10,
+      "wins": 1
+    },
+    "459246326039838730": {
+      "games_played": 8,
+      "last_played_at": "2026-04-17T09:20:35.967718+00:00",
+      "total_correct_answers": 23,
+      "wins": 0
+    },
+    "376575030642868224": {
+      "games_played": 6,
+      "total_correct_answers": 32,
+      "wins": 2,
+      "last_played_at": "2026-04-17T09:03:26.096337+00:00"
+    }
+  },
+  "943781435452571658": {
+    "417408916419379220": {
+      "games_played": 3,
+      "total_correct_answers": 3,
+      "wins": 1,
+      "last_played_at": "2026-04-17T06:50:41.618530+00:00"
+    }
+  }
+}
